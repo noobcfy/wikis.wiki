@@ -8,9 +8,9 @@ bash <(wget --no-check-certificate -qO- 'https://sh.xdmb.xyz/xiandan/xd.sh')
 ### 1、支付管理  
 目前暂时支持两类支付（支付宝当面付、聚合支付）  
 ##### 1.1、当面付  
-![当面付](https://github.com/noobcfy/wikis/blob/dev/Screenshots/payMethod1.png)  
+![当面付](https://noobcfy.github.io/wikis/Screenshots/payMethod1.png)  
 ##### 1.2、聚合支付  
-![聚合支付](https://github.com/noobcfy/wikis/blob/dev/Screenshots/payMethod2.png)  
+![聚合支付](https://noobcfy.github.io/wikis/Screenshots/payMethod2.png)  
 为上传普通收款二维码的方式，需上传普通的收款二维码图片用于收款。已集成V免签回调接口，可以下载V免签安桌端、或win端监控程序实现自动收款。  
 由于V免签客户端仅支持http模式的请求，请务必保证面板http可访问，不要强制使用https，否则可能导致回调不生效。  
   
@@ -23,12 +23,12 @@ bash <(wget --no-check-certificate -qO- 'https://sh.xdmb.xyz/xiandan/xd.sh')
 ##### 2.1、商品分类  
 可管理商品的分组、用于发卡站多类别的商品展示 
 ##### 2.2、公告管理   
-![公告管理](https://github.com/noobcfy/wikis/blob/dev/Screenshots/notice.png)  
+![公告管理](https://noobcfy.github.io/wikis/Screenshots/notice.png)  
 ##### 2.2、添加商品  
 商品可添加流量转发和普通卡密。  
 流量转发：由系统产生卡密，可以关联系统中的服务器并设置流量转发的一些初始属性（可用端口数、限速值）  
-![流量转发](https://github.com/noobcfy/wikis/blob/dev/Screenshots/item1.png)  
-![管理服务器](https://github.com/noobcfy/wikis/blob/dev/Screenshots/item-server.png)  
+![流量转发](https://noobcfy.github.io/wikis/Screenshots/item1.png)  
+![管理服务器](https://noobcfy.github.io/wikis/Screenshots/item-server.png)  
 ###### 字段说明   
 余额：可用于续费、购买流量包、重置流量等，可通过充值、支付获取。  
 续费单价：每个续费期内需要花费的费用。  
@@ -41,7 +41,7 @@ bash <(wget --no-check-certificate -qO- 'https://sh.xdmb.xyz/xiandan/xd.sh')
 管理现有商品的卡密，有卡密生成、导出至其他发卡系统，批量导入、删除等功能。
 
 ### 3、用户管理  
-![用户管理](https://github.com/noobcfy/wikis/blob/dev/Screenshots/user-edit.png)  
+![用户管理](https://noobcfy.github.io/wikis/Screenshots/user-edit.png)  
 用户管理编辑时可变更用户信息（包括余额、续费单价、续费周期、流量重置价格、临时流量包价格等信息）。 
 ###### 字段说明   
 余额：可用于续费、购买流量包、重置流量等，可通过充值、支付获取。  
@@ -50,7 +50,7 @@ bash <(wget --no-check-certificate -qO- 'https://sh.xdmb.xyz/xiandan/xd.sh')
 流量重置价格：流量重置时花费的费用。  
 临时流量包价格：流量包的单价 （100G起）比如设置 1  代表  1元可购买100G。
 
-![用户管理](https://github.com/noobcfy/wikis/blob/dev/Screenshots/user-info.png)  
+![用户管理](https://noobcfy.github.io/wikis/Screenshots/user-info.png)  
 ###### 3.1、充值  
 可自定义充值的金额用于续费、重置流量以及购买临时流量包，点击确定将生成充值订单支付后余额增加固定数值。  
 ###### 3.2、重置流量  
@@ -69,7 +69,7 @@ bash <(wget --no-check-certificate -qO- 'https://sh.xdmb.xyz/xiandan/xd.sh')
 不开启时需要手动操作续费。  
 
 ### 4、订单管理
-![订单管理](https://github.com/noobcfy/wikis/blob/dev/Screenshots/order.png)
+![订单管理](https://noobcfy.github.io/wikis/Screenshots/order.png)
 ###### 4.1、支付  
 订单为待支付状态时，点击可弹出支付窗口，选择支付方式，扫码支付指定红色字体金额，等待回调。如5分钟内未成功回调请点击已支付按钮，通知管理员已支付。  
 ###### 4.2、审核
@@ -85,8 +85,8 @@ bash <(wget --no-check-certificate -qO- 'https://sh.xdmb.xyz/xiandan/xd.sh')
 
 
 ### 5、商店  
-![注册](https://github.com/noobcfy/wikis/blob/dev/Screenshots/shop.png)  
+![注册](https://noobcfy.github.io/wikis/Screenshots/shop.png)  
 简易发卡站没什么好说的 购买后将卡密发送至买家指定邮箱，用户使用卡密在注册页面进行注册，现有用户可在登录后右上角使用商品码。
 
 ### 6、注册
-![注册](https://github.com/noobcfy/wikis/blob/dev/Screenshots/register.png)
+![注册](https://noobcfy.github.io/wikis/Screenshots/register.png)
